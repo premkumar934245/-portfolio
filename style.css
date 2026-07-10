@@ -98,15 +98,13 @@ h2{
     display:flex;
     gap:20px;
     width:max-content;
-    animation:slide 15s linear infinite;
+    animation:slide 10s linear infinite;
 }
 
 @keyframes slide{
-    from{
-        transform:translateX(100%);
-    }
+    
     to{
-        transform:translateX(-100%);
+        transform:translateX(-50%);
     }
 }
 
